@@ -18,3 +18,5 @@
 - [x] Add the Home Registration & Clock-In button and four attendance tabs.
 - [x] Add device-local person registration, reference photos, custom shifts, and synced profile statistics.
 - [x] Verify registration, role dropdowns, punctuality, clock-ins, and reload persistence.
+- [ ] Upgrade Talent Reels for raw video uploads up to 500MB with visible progress and safe cloud access.
+- [ ] Refresh WRCAN install metadata and add Android/iOS install guidance using the existing worker.
